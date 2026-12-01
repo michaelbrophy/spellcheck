@@ -111,6 +111,9 @@ public class InputFileService {
     }
 
     private static String removePunctuationAndWhitespace(String input) {
+    
+        // add some code here
+
         return input.replaceAll("[\\p{P}\\s]+", "");
     }
 }
